@@ -2,10 +2,10 @@
 
 Simulated Annealing para o Problema de Roteamento de Veículos Capacitados (CVRP).
 
-Trabalho 2 da disciplina de Meta-heurísticas (DI/UFES, 2026/2), feito por Gustavo Penna e
+Trabalho 2 da disciplina de Meta-heurísticas na UFES em 2026/2, feito por Gustavo Penna e
 Antônio Ferreira.
 
-## O que tem aqui
+## Estrutura
 
 ```
 T2_CVRP_SA.ipynb     notebook com todo o código, os testes e os experimentos
